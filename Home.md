@@ -35,9 +35,9 @@ Commands (ICommand implementations)
 
 Messaging / messenger pattern 
 
-	- [[Messenger]] (all), implementation of the messenger pattern to use with MVVM 
-	- [[CallbackMessage]] (all), base message class with a result callback 
-	- [[TextMessage]] (all)
+- [[Messenger]] (all), implementation of the messenger pattern to use with MVVM 
+- [[CallbackMessage]] (all), base message class with a result callback 
+- [[TextMessage]] (all)
 
 ## Collections
 
