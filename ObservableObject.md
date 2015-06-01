@@ -1,5 +1,5 @@
-Package: MyToolkit
-Platforms: All (PCL)
+- Package: MyToolkit
+- Platforms: All (PCL)
 
 Subclasses: 
 
@@ -71,4 +71,4 @@ The following code shows how to update/raise a changed event for a dependent pro
 
 ### Source code
 
-- <https://mytoolkit.codeplex.com/SourceControl/latest#MyToolkit/Model/ObservableObject.cs>
+- <https://github.com/MyToolkit/Core/blob/master/MyToolkit/Model/ObservableObject.cs>
