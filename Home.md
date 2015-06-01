@@ -1,6 +1,6 @@
 Legend: 
 
-- all = Available for all platforms (PCL)
+- All = Available for all platforms (PCL)
 - SL = Silverlight 5
 - WinRT(Universal) = Windows 8 and Windows Phone 8 (PCL library for W8 and WP8)
 - WP7SL = Windows Phone 7 Silverlight
@@ -8,7 +8,7 @@ Legend:
 - WPF = .NET 4.5 (WPF)
 - WP = WP7SL and WP8SL
 
-Most popular:  YouTube,  Http,  Paging,  ObservableCollectionView, ...
+Most popular: [[YouTube]], [[Http]], [[Paging|Paging Overview]], [[ObservableCollectionView]], ...
 
 ## MVVM (Model-View-ViewModel)
 
