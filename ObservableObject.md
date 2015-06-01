@@ -1,10 +1,8 @@
 - Package: MyToolkit
 - Platforms: All (PCL)
-
-Subclasses: 
-
-- [[ViewModelBase]] 
-- [[GraphObservableObject]]
+- Subclasses: 
+    - [[ViewModelBase]] 
+    - [[GraphObservableObject]]
 
 Class which implements [INotifyPropertyChanged](http://msdn.microsoft.com/en-us/library/system.componentmodel.inotifypropertychanged(v=vs.110).aspx) (INPC). If your object needs bindable properties or property changed events, simply inherit from ObservableObject and implement the properties as shown below. 
 
