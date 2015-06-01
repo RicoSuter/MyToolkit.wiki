@@ -8,9 +8,7 @@ Subclasses:
 
 Class which implements [INotifyPropertyChanged](http://msdn.microsoft.com/en-us/library/system.componentmodel.inotifypropertychanged(v=vs.110).aspx) (INPC). If your object needs bindable properties or property changed events, simply inherit from ObservableObject and implement the properties as shown below. 
 
-## Usage
-
-### Implementation of an observable property
+## Implementation of an observable property
 
 With the following property implementations any refactorings will work properly. 
 
@@ -44,7 +42,7 @@ public class MyViewModel : ObservableObject
 
 Defining the property name as string is also possible but not recommended as it causes problems when refactoring. The performance impact of using lambdas versus strings is very small. 
 
-### Property changed event for dependent properties
+## Property changed event for dependent properties
 
 The following code shows how to update/raise a changed event for a dependent property: 
 
