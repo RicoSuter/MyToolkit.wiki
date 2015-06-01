@@ -71,4 +71,4 @@ public class MyViewModel : ObservableObject
 
 ### Source code
 
-- <https://github.com/MyToolkit/Core/blob/master/MyToolkit/Model/ObservableObject.cs>
+- [ObservableObject.cs](https://github.com/MyToolkit/Core/blob/master/MyToolkit/Model/ObservableObject.cs)
