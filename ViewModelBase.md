@@ -78,7 +78,10 @@ To access the view model in the view's code-behind add a **Model** property:
 ```CSharp
 public sealed partial class MyPage
 {
-    public MyPageModel Model { get { return (MyPageModel)Resources["ViewModel"]; } }
+    public MyPageModel Model 
+    { 
+        get { return (MyPageModel)Resources["ViewModel"]; }
+    }
 
     public MainPage()
     {
