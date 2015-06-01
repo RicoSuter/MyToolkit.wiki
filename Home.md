@@ -16,7 +16,7 @@ Package: MyToolkit
 
 [[MVVM Overview]]
 
-- The article "[Recommendations and best practices for implementing MVVM and XAML/.NET applications]"(http://blog.rsuter.com/recommendations-best-practices-implementing-mvvm-xaml-net-applications) explains how to use the MVVM classes. 
+- The article "[Recommendations and best practices for implementing MVVM and XAML/.NET applications](http://blog.rsuter.com/recommendations-best-practices-implementing-mvvm-xaml-net-applications)" explains how to use the MVVM classes. 
 
 View models 
 
