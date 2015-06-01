@@ -69,7 +69,8 @@ Package: MyToolkit.Extended
 
 [[Paging Overview]]: Improved frame and page classes for Universal and Windows Phone Silverlight apps. 
 
-- Universal apps (W8.1 and WP8.1) MtApplication 
+- Universal apps (W8.1 and WP8.1) 
+	- [[MtApplication]]
 	- [[MtFrame]]
 	- [[MtPage]]
 	- [[MtSuspensionManager]]
