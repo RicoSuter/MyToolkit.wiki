@@ -69,6 +69,6 @@ public class MyViewModel : ObservableObject
 }
 ```
 
-### Source code
+## Source code
 
 - [ObservableObject.cs](https://github.com/MyToolkit/Core/blob/master/MyToolkit/Model/ObservableObject.cs)
