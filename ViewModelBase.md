@@ -4,7 +4,7 @@
 
 Base implementation of a view model. 
 
-Additional properties: 
+Properties and methods: 
 
 - **IsLoading**: Boolean property with internal counter. If the property is set to true, a counter gets increased and the return value is only false if the counter is 0. This is useful to have multiple asynchronous running task and the loading state is true until the last task has finished.
 - **Initialize** method which initializes the view model and should be called only once (usually in the view's constructor). The trick is to put most of the initialize logic in this method and not the constructor, because this method is only called when the application is started but not in the Visual Studio designer. This way the view model can be instantiated in the designer and does not throw an exception when using not initialized objects in the view model's constructor (e.g. services resolved by the [[ServiceLocator]]). 
