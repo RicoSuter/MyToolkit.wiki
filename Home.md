@@ -16,26 +16,26 @@ Package: MyToolkit
 
 [[MVVM Overview]]
 
-- The article "[Recommendations and best practices for implementing MVVM and XAML/.NET applications](http://blog.rsuter.com/recommendations-best-practices-implementing-mvvm-xaml-net-applications)" explains how to use the MVVM classes. 
+The article "[Recommendations and best practices for implementing MVVM and XAML/.NET applications](http://blog.rsuter.com/recommendations-best-practices-implementing-mvvm-xaml-net-applications)" explains how to use the MVVM classes. 
 
-View models 
+**View models** 
 
 - [[ViewModelBase]] (all), view model base class which implements [[ObservableObject]] and provides a loading property and life cycle methods 
 - [[ViewModelHelper]] (all): Contains helper methods to correctly wire up view models to views or the Windows Phone progress bar. 
 
-Data modelling 
+**Data modelling** 
 
 - [[ObservableObject]] (all), INotifyPropertyChanged implementation to simplify observable model implementation 
 - [[GraphObservableObject]] (all), observable object with child tracking and property changed event with old and new value 
 - [[UndoRedoManager]] (all), transparent undo/redo implementation based on a graph of observable objects
 
-Commands (ICommand implementations) 
+**Commands** (ICommand implementations) 
 
 - [[RelayCommand]] (all), an ICommand implementation which takes an action and a predicate to run its logic 
 - [[AsyncRelayCommand]] (all), an ICommand implementation which takes a task returning function and a predicate to run its logic 
 - [[CommandBase]] (all), observable abstract ICommand base implementation
 
-Messaging / messenger pattern 
+**Messaging / messenger pattern** 
 
 - [[Messenger]] (all), implementation of the messenger pattern to use with MVVM 
 - [[CallbackMessage]] (all), base message class with a result callback 
