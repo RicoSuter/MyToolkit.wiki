@@ -1,3 +1,5 @@
+Legend: 
+
 - all = Available for all platforms (PCL)
 - SL = Silverlight 5
 - WinRT(Universal) = Windows 8 and Windows Phone 8 (PCL library for W8 and WP8)
