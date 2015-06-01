@@ -13,7 +13,10 @@ The static methods should be called in the view's constructor:
 ```CSharp
 public sealed partial class MyPage
 {
-    public MyPageModel Model { get { return (MyPageModel)Resources[["ViewModel"|"ViewModel"]]; } }
+    public MyPageModel Model 
+	{ 
+		get { return (MyPageModel)Resources["ViewModel"]; } 
+	}
 
     public MainPage()
     {
@@ -29,7 +32,10 @@ The class [[MtPage]] directly provides the **RegisterViewModel** and **BindViewM
 ```CSharp
 public sealed partial class MyPage
 {
-    public MyPageModel Model { get { return (MyPageModel)Resources[["ViewModel"|"ViewModel"]]; } }
+    public MyPageModel Model 
+	{ 
+		get { return (MyPageModel)Resources["ViewModel"]; } 
+	}
 
     public MainPage()
     {
