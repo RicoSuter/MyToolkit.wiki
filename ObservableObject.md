@@ -1,6 +1,6 @@
-- Package: MyToolkit
-- Platforms: All (PCL)
-- Subclasses: 
+- **Package:** MyToolkit
+- **Platforms:** All (PCL)
+- **Subclasses:** 
     - [[ViewModelBase]] 
     - [[GraphObservableObject]]
 
