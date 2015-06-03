@@ -122,4 +122,4 @@ To prevent showing of error messages for example after navigating from a page, c
 
 ## Silverlight
 
-In Silverlight you have to create a [[HttpRequest]] object and set `AutomaticDecompression` to `None` - otherwise an exception is thrown. 
+In Silverlight you have to create an [[HttpRequest]] object and set `AutomaticDecompression` to `None` - otherwise an exception is thrown. 
