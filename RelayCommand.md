@@ -8,7 +8,8 @@ The **RelayCommand** class implements the interface **ICommand** which can be us
 
 ```XAML
 <Button Command="{Binding CreatePersonCommand}" />
-<Button Command="{Binding DeletePersonCommand}" CommandParameter="{Binding Person}" />
+<Button Command="{Binding DeletePersonCommand}" 
+        CommandParameter="{Binding Person}" />
 ```
 
 And the view model with the commands: 
