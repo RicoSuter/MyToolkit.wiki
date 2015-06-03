@@ -7,7 +7,7 @@ A message base class with a callback to provide a message result.
 
 ## Usage
 
-The following code snippets show how to send a callback message and process its response. The standard way is to call the [[Messenger]]'s SendAsync method and process the returned result (the method may also throw an exception when the callback message fails):
+The following code snippets show how to send a callback message and process its response. The standard way is to call the [[Messenger]]'s `SendAsync()` method and process the returned result (the method may also throw an exception when the callback message fails):
 
 ```CSharp
 var message = new TextMessage("Message", "Title", MessageButton.YesNo);
