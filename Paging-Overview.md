@@ -13,10 +13,10 @@ The idea was to completely replace the original Frame and Page class usages thro
 
 Check out the following classes for more information about the new features: 
 
-- [[MtPage|MtPage]]: New async event methods, simplified state handling, page caching, ...
-- [[MtFrame|MtFrame]]: Improved page stack handling, transition animations, ...
-- [[MtApplication|MtApplication]]
-- [[MtSuspensionManager|MtSuspensionManager]]
+- [[MtPage]]: New async event methods, simplified state handling, page caching, ...
+- [[MtFrame]]: Improved page stack handling, transition animations, ...
+- [[MtApplication]]
+- [[MtSuspensionManager]]
 
 ### Usage
 
@@ -89,8 +89,8 @@ Full sample: [App.xaml.cs](https://github.com/MyToolkit/Core/blob/master/SampleW
 
 To use the new paging classes without changing the application class, perform the following steps: 
 - In App.xaml.cs replace the following class usages: 
- 	- Frame with [[MtFrame|MtFrame]]
-    - SuspensionManager with [[MtSuspensionManager|MtSuspensionManager]]
+ 	- Frame with [[MtFrame]]
+    - SuspensionManager with [[MtSuspensionManager]]
 
 ```CSharp
 protected override async void OnLaunched(LaunchActivatedEventArgs args)

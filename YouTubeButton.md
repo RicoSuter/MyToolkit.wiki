@@ -1,16 +1,16 @@
 - **Package:** MyToolkit.Extended
 - **Platforms:** WP7SL, WP8SL
 
-Button with an image preview of the **YouTube** video. Use the **YouTubeButton** together with the [[YouTube]] class: 
+Button with an image preview of a YouTube video. Use the `YouTubeButton` together with the [[YouTube]] class: 
 
 ```XAML
-<YouTubeButton YouTubeID="youtube movie id" Click="OnButtonClick" />
+<YouTubeButton YouTubeID="[YouTube_Movie_Id]" Click="OnButtonClick" />
 ```
 
 ```CSharp
-private void OnButtonClick(object o, RoutedEventArg e)
+private void OnButtonClick(object sender, RoutedEventArg args)
 {
- var ctrl = (YouTubeButton) o;
- YouTube.Play(ctrl.YouTubeID, ...);
+	var ctrl = (YouTubeButton) sender;
+	YouTube.Play(ctrl.YouTubeID, ...);
 }
 ```

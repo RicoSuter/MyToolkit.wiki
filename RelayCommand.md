@@ -4,7 +4,7 @@
 
 See also [[AsyncRelayCommand]]
 
-The **RelayCommand** class implements the interface **ICommand** which can be used in various XAML elements, for example the **Button** control. The following listing shows sample XAML which binds to commands: 
+The `RelayCommand` class implements the interface `ICommand` which can be used in various XAML elements, for example the `Button` control. The following listing shows sample XAML which binds to commands: 
 
 ```XAML
 <Button Command="{Binding CreatePersonCommand}" />
@@ -39,9 +39,9 @@ public MyViewModel
 }
 ```
 
-The RelayCommand without parameter (non-generic) also implements **INotifyPropertyChanged** for the **CanExecute** property. 
+The `RelayCommand` without parameter (non-generic) also implements `INotifyPropertyChanged` for the `CanExecute` property. 
 
-To manually tell the GUI that the can execute state has changed, simply call the RaiseCanExecuteChanged method: 
+To manually tell the GUI that the can execute state has changed, simply call the `RaiseCanExecuteChanged()` method: 
 
 ```CSharp
 DeletePersonCommand.RaiseCanExecuteChanged();

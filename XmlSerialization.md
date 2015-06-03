@@ -5,16 +5,18 @@ Used to serialize and deserialize an object to XML (using the .NET XML serialize
 
 ```CSharp
 var person = new Person();
+
 ...
+
 var xml = XmlSerialization.Serialize(person);
 var person2 = XmlSerialization.Deserialize<Person>(xml);
 ```
 
-**Note:** Use the BCL .NET **XmlAttribute**, **XmlTag**, **XmlIgnore**, etc attributes to control the serialization process...
+**Note:** Use the BCL .NET `XmlAttribute`, `XmlTag`, `XmlIgnore`, etc attributes to control the serialization process...
 
-If you have circular references use the [[DataContractSerialization]] class and the preserveReferences option because the XML serializer does not support circular references and will eventually throw a StackOverflowException. 
+If you have circular references use the [[DataContractSerialization]] class and the preserveReferences option because the XML serializer does not support circular references and will eventually throw a `StackOverflowException`. 
 
 Additional methods: 
 
-- SerializeAsync
-- DeserializeAsync
+- SerializeAsync()
+- DeserializeAsync()

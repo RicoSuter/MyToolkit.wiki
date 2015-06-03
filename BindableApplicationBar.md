@@ -8,13 +8,13 @@ A wrapper around the ApplicationBar control with support for bindings for the pr
     ...
     xmlns:Paging="clr-namespace:MyToolkit.Paging;assembly=MyToolkit.Extended">
 
- ...
+    ...
 
- <Paging:BindableApplicationBar.ApplicationBar>
-  <Paging:BindableApplicationBar>
-   <Paging:BindableApplicationBarIconButton ... Command="{Binding ...}" />
-  </Paging:BindableApplicationBar>
- </Paging:BindableApplicationBar.ApplicationBar>
+    <Paging:BindableApplicationBar.ApplicationBar>
+        <Paging:BindableApplicationBar>
+            <Paging:BindableApplicationBarIconButton ... Command="{Binding ...}" />
+        </Paging:BindableApplicationBar>
+    </Paging:BindableApplicationBar.ApplicationBar>
 </phone:PhoneApplicationPage>
 ```
 
@@ -29,13 +29,15 @@ To have direct bindings to the ViewModel defined in the page resources:
         <viewModels:ListPageViewModel x:Key="viewModel" />
     </phone:PhoneApplicationPage.Resources>
     
-    <Grid x:Name="LayoutRoot" Background="Transparent" DataContext="{StaticResource viewModel}">
+    <Grid x:Name="LayoutRoot" Background="Transparent" 
+          DataContext="{StaticResource viewModel}">
         ...
     </Grid>
     
     <Paging:PhonePage.ApplicationBar>
         <Paging:BindableApplicationBar DataContext="{Binding viewModel}">
-            <Paging:BindableApplicationBarIconButton Command="{Binding MyCommand}" />
+            <Paging:BindableApplicationBarIconButton 
+                Command="{Binding MyCommand}" />
         </Paging:BindableApplicationBar>
     </Paging:PhonePage.ApplicationBar>
 </phone:PhoneApplicationPage>

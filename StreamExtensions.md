@@ -1,7 +1,7 @@
 - **Package:** MyToolkit
 - **Platforms:** All (PCL)
 
-Extension methods for streams. 
+Extension methods for `Stream`s. 
 
 Extension methods: 
 

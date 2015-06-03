@@ -27,7 +27,7 @@ public sealed partial class MyPage
 }
 ```
 
-The class [[MtPage]] directly provides the **RegisterViewModel** and **BindViewModelToStatusBarProgress** methods which internally call the [[ViewModelHelper]] methods: 
+The class [[MtPage]] directly provides the `RegisterViewModel()` and `BindViewModelToStatusBarProgress()` methods which internally call the [[ViewModelHelper]] methods: 
 
 ```CSharp
 public sealed partial class MyPage

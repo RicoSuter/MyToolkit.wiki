@@ -12,7 +12,7 @@ A workflow activity describes one state of a workflow definition. **Important:**
 
 ## Usage
 
-The idea of the WorkflowActivityBase class is to inherit from it and override the **PrepareAsync** or **CompleteAsync** methods: 
+The idea of the WorkflowActivityBase class is to inherit from it and override the `PrepareAsync()` or `CompleteAsync()` methods: 
 
 ```CSharp
 [[XmlType("MockActivity")]
@@ -28,6 +28,6 @@ public class MockActivity : WorkflowActivityBase
 }
 ```
 
-The **CompleteAsync** method has to return a [[WorkflowActivityResult]] object which contains the description of the next activities, a value indicating whether the execution was successful and a custom result value. 
+The `CompleteAsync()` method has to return a [[WorkflowActivityResult]] object which contains the description of the next activities, a value indicating whether the execution was successful and a custom result value. 
 
 TODO: Describe PrepareAsync method

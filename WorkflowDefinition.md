@@ -31,7 +31,7 @@ After defining a workflow definition, we can create [[WorkflowInstance]] objects
 var instance = workflow.CreateInstance();
 ```
 
-The instance is now in the initial state and has the **StartActivity** in the list of current activities. 
+The instance is now in the initial state and has the `StartActivity()` in the list of current activities. 
 
 ### Serialization
 
@@ -42,7 +42,7 @@ var xml = workflow.ToXml();
 var workflow = WorkflowDefinition.FromXml(xml, activityTypes, parameterTypes);
 ```
 
-As we can see, the **FromXml** needs to know all the possible activity and parameter types so that the serialization can work. These types could be loaded using reflection: 
+As we can see, the `FromXml()` method needs to know all the possible activity and parameter types so that the serialization can work. These types could be loaded using reflection: 
 
 ```CSharp
 var activityTypes = Assembly.GetExecutingAssembly()

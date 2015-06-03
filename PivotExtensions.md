@@ -1,7 +1,7 @@
 - **Package:** MyToolkit.Extended
 - **Platforms:** WinRT(Universal) Windows Phone only
 
-*Notice:* Use these attached properties only for Windows Phone's native Pivot control; this control is not available for Windows Store apps and the usage of the attached property will not work. Check out [[MtPivot]] for a pivot implementation for Windows Store apps. 
+**Notice:** Use these attached properties only for Windows Phone's native Pivot control; this control is not available for Windows Store apps and the usage of the attached property will not work. Check out [[MtPivot]] for a pivot implementation for Windows Store apps. 
 
 Attached properties: 
 

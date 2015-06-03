@@ -8,7 +8,7 @@ Properties and methods:
 
 - **IsLoading**: Boolean property with internal counter. If the property is set to true, a counter gets increased and the return value is only false if the counter is 0. This is useful to have multiple asynchronous running task and the loading state is true until the last task has finished.
 - **Initialize** method which initializes the view model and should be called only once (usually in the view's constructor). The trick is to put most of the initialize logic in this method and not the constructor, because this method is only called when the application is started but not in the Visual Studio designer. This way the view model can be instantiated in the designer and does not throw an exception when using not initialized objects in the view model's constructor (e.g. services resolved by the [[ServiceLocator]]). 
-- **OnLoaded** and **OnUnloaded**: When correctly wired (using the [[ViewModelHelper]]**.RegisterViewModel** method), called when the view has been loaded or unloaded. 
+- **OnLoaded** and **OnUnloaded**: When correctly wired (using the [[ViewModelHelper]]`.RegisterViewModel()` method), called when the view has been loaded or unloaded. 
 
 ## Implementation of a view model class
 
@@ -55,7 +55,7 @@ public class MyPageModel : ViewModelBase
 }
 ```
 
-As you can see, the service is resolved in the **Initialize** method and not the constructor. This is needed for proper Visual Studio designer support: On design time, there are no services available and accessing them in the constructor would cause an exception. This way the Initialize method is only called when the application is really started. 
+As you can see, the service is resolved in the `Initialize()` method and not the constructor. This is needed for proper Visual Studio designer support: On design time, there are no services available and accessing them in the constructor would cause an exception. This way the `Initialize()` method is only called when the application is really started. 
 
 **2. Connect the view model to the view**
 
@@ -63,13 +63,13 @@ It is recommended to instantiate the view model as resource because this adds co
 
 ```XAML
 <Paging:MtPage ...>
- <Paging:MtPage.Resources>
-  <ViewModels:MyViewModel x:Key="ViewModel" />
- </Paging:MtPage.Resources>
- 
- <Grid DataContext="{StaticResource ViewModel}">
-  ...
- </Grid>
+    <Paging:MtPage.Resources>
+        <ViewModels:MyViewModel x:Key="ViewModel" />
+    </Paging:MtPage.Resources>
+    
+    <Grid DataContext="{StaticResource ViewModel}">
+        ...
+    </Grid>
 </Paging:MtPage>
 ```
 
@@ -92,7 +92,7 @@ public sealed partial class MyPage
 }
 ```
 
-The **RegisterViewModel** method of the [[MtPage]] class (calls the corresponding [[ViewModelHelper]] method) can also be replaced (**beware:** page state life cycle methods, e.g. LoadState, are not triggered this way): 
+The `RegisterViewModel()` method of the [[MtPage]] class (calls the corresponding [[ViewModelHelper]] method) can also be replaced (**beware:** page state life cycle methods, e.g. `LoadState()`, are not triggered this way): 
 
 ```CSharp
 public MainPage()
@@ -136,7 +136,7 @@ public class MyPageModel : ViewModelBase
 }
 ```
 
-The **IsLoading** property should be bound to a [ProgressIndicator](http://msdn.microsoft.com/library/windows/apps/microsoft.phone.shell.progressindicator), [ProgressRing](http://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.controls.progressring) or the Windows Phone system tray's progress bar (easiest way is by using the [[ViewModelHelper]]**.BindViewModelToStatusBarProgress** method). 
+The `IsLoading` property should be bound to a [ProgressIndicator](http://msdn.microsoft.com/library/windows/apps/microsoft.phone.shell.progressindicator), [ProgressRing](http://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.controls.progressring) or the Windows Phone system tray's progress bar (easiest way is by using the [[ViewModelHelper]]**.BindViewModelToStatusBarProgress** method). 
 
 ## Source code
 

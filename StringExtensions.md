@@ -1,7 +1,7 @@
 - **Package:** MyToolkit
 - **Platforms:** All (PCL)
 
-Extension methods for System.String: 
+Extension methods for `System.String`: 
 
 - EscapeUriString
 - RemoveHtmlTags

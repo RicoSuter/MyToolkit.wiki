@@ -26,15 +26,15 @@ Used to create a pivot experience like in Windows Phone apps.
 
 ![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=755927)
 
-The HeaderTemplate is not needed and a default one is provided...
+The `HeaderTemplate` is not needed and a default one is provided...
 
-A pivot item has the property Preload which is true by default. If this is set to false, the pivot is not loaded until the pivot is visible. This can be useful to improve performance when a pivot takes a long time to load...
+A pivot item has the property `Preload` which is `true` by default. If this is set to `false`, the pivot is not loaded until the pivot is visible. This can be useful to improve performance when a pivot takes a long time to load...
 
 ## Accessing elements within a pivot
 
-It is not possible to name an element using the **x:Name** attribute and access them with the variable in the control's code-behind because the pivots are not loaded at the time the variables are loaded. However you can call the **FrameworkElement.FindName(...)** method with the element's name to get a reference to the element. 
+It is not possible to name an element using the `x:Name` attribute and access them with the variable in the control's code-behind because the pivots are not loaded at the time the variables are loaded. However you can call the `FrameworkElement.FindName(...)` method with the element's name to get a reference to the element. 
 
-**Note:** Only elements from pivot items which have been loaded - i.e. clicked by user or **Preloaded = true** (preloaded by default) - can be accessed.
+**Note:** Only elements from pivot items which have been loaded - i.e. clicked by user or `Preloaded = true` (preloaded by default) - can be accessed.
 
 ```XAML
 <Controls:MtPivot Loaded="OnPivotLoaded">

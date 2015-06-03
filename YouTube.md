@@ -3,11 +3,11 @@
 
 ## Windows Phone Silverlight
 
-**YouTube.Play** will download the YouTube page of the required YouTube-ID, search for the appropriate MP4-link and then play the video with the **MediaPlayerLauncher**. It's a better method than using the **WebBrowserTask** and browse to a YouTube-URL (eg "vnd.youtube:YOUTUBEID?vndapp=youtube_mobile")
+The `YouTube.Play()` method will download the YouTube page of the required YouTube movie ID, search for the appropriate MP4 link and then play the video using the `MediaPlayerLauncher`. It is a better method than using the `WebBrowserTask` and browse to a YouTube URL (eg `vnd.youtube:YOUTUBEID?vndapp=youtube_mobile`). 
 
-The simplest call is **YouTube.Play("youtubeid")**. This does not need any changes in the page code. To deactivate the current page until the MP4-link has been found, use **YouTube.Play("youtubeid", false)**. 
+The simplest call is `YouTube.Play("YouTube_Movie_Id")`. This does not need any changes in the page code. To deactivate the current page until the MP4 link has been found, use `YouTube.Play("YouTube_Movie_Id", false)`. 
 
-There are two problems with the previous method. First it does not allow the user to cancel the download of the MP4 link (you have to extend the page's **OnBackKeyPress** method). The second problem is that after downloading the video MP4 link you will notice that the page will be active until the MediaPlayerLauncher has started. To solve both problems use **YouTube.Play("youtubeid", true)** and add the following code in **OnNavigatedTo** and **OnBackKeyPress**. This is the best but most "complex" solution: 
+There are two problems with the previous method. First it does not allow the user to cancel the download of the MP4 link (you have to extend the page's `OnBackKeyPress()` method). The second problem is that after downloading the video MP4 link you will notice that the page will be active until the `MediaPlayerLauncher` has started. To solve both problems use `YouTube.Play("YouTube_Movie_Id", true)` and add the following code in `OnNavigatedTo()` and `OnBackKeyPress()`. This is the best but most "complex" solution: 
 
 ```CSharp
 public partial class MyPage : PhoneApplicationPage
@@ -50,7 +50,7 @@ public partial class MyPage : PhoneApplicationPage
 }
 ```
 
-When using [[ExtendedPage]] from MyToolkit, you cannot override the OnKeyBackPress method. Instead you have to register a key back handler: 
+When using [[ExtendedPage]] from MyToolkit, you cannot override the `OnKeyBackPress()` method. Instead you have to register a key back handler: 
 
 ```CSharp
 public partial class MyPage : PhoneApplicationPage
@@ -70,9 +70,9 @@ public partial class MyPage : PhoneApplicationPage
 **For Universal Windows and Windows Phone apps**
 
 ### Play with MediaElement
-To play a YouTube video using a MediaElement, use the GetVideoUriAsync method: 
+To play a YouTube video using a `MediaElement`, use the `GetVideoUriAsync()` method: 
 
-The XAML with the MediaElement: 
+The XAML with the `MediaElement`: 
 
 ```XAML
 <MediaElement x:Name="player" Width="480" Height="320" />
@@ -91,10 +91,10 @@ else
 	// TODO show error (video uri not found)
 ```
 
-To avoid buffering issues in low bandwidth scenarios it is recommended to use the MS [player framework](https://playerframework.codeplex.com) (see [this discussion](http://mytoolkit.codeplex.com/discussions/433193))
+To avoid buffering issues in low bandwidth scenarios it is recommended to use the MS [player framework](https://playerframework.codeplex.com) (also check out [this discussion](http://mytoolkit.codeplex.com/discussions/433193))
 
 ### Play in external player
-**TODO:** Find out how to do replace the Windows Phone's MediaPlayerLauncher class to implement YouTube.PlayAsync. See [this StackOverflow question](http://stackoverflow.com/questions/24686773/replacement-of-mediaplayerlauncher-in-windows-phone-8-1-universal-apps). 
+**TODO:** Find out how to do replace the Windows Phone's `MediaPlayerLauncher` class to implement `YouTube.PlayAsync()`. Check out [this StackOverflow question](http://stackoverflow.com/questions/24686773/replacement-of-mediaplayerlauncher-in-windows-phone-8-1-universal-apps). 
 
 Solution may look like this but the current code launches the browser instead of video player (when not using the options). 
 
