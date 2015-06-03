@@ -42,7 +42,7 @@ view.TrackCollectionChanges = true; // this will force a refiltering and resorti
 view.AddRange(collection);
 ```
 
-The ObservableCollectionView uses [[weak events|WeakEvent]]] to register on the original source list to avoid memory leaks, but you should always call Dispose to correctly delete the view.
+The ObservableCollectionView uses [[weak events|WeakEvent]] to register on the original source list to avoid memory leaks, but you should always call Dispose to correctly delete the view.
 
 ## Usage in a view model
 
