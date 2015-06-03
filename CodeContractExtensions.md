@@ -1,5 +1,5 @@
-Package: MyToolkit
-Platforms: PCL
+- **Package:** MyToolkit
+- **Platforms:** PCL
 
 The class provides extension methods for validating method parameters. The methods throw an [ArgumentNullException](http://msdn.microsoft.com/library/system.argumentnullexception(v=vs.110).aspx) and provide Code Contracts for the calling methods. 
 
@@ -45,10 +45,10 @@ public void Foo(object a, string b)
 }
 ```
 
-**Note**: The extension methods in the MyToolkit.Legacy PCL library do not support Code Contracts, but they throw ArgumentNullExceptions. 
+**Note**: The extension methods in the MyToolkit.Legacy PCL library do not support Code Contracts, but they throw `ArgumentNullException`s. 
 
 ## Source code
 
-The CodeContractExtensions class has no dependencies to the MyToolkit library and can also be used as "standalone" class:
+The `CodeContractExtensions` class has no dependencies to the MyToolkit library and can also be used as "standalone" class:
 
 - [CodeContractExtensions.cs](https://github.com/MyToolkit/Core/blob/master/MyToolkit/Utilities/CodeContractExtensions.cs)
