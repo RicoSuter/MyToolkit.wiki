@@ -23,7 +23,7 @@ var result = await Messenger.Default.SendAsync(new TextMessage("text"));
 var result = await new TextMessage("text").SendAsync();
 ```
 
-The following code will unregister all messages from the given object. In Windows Phone applications, this should be called in the **App** class in the methods **{"Application_Closing"}** and **{"Application_Deactivated"}**. 
+The following code will unregister all messages from the given object. In Windows Phone applications, this should be called in the `App` class in the methods `Application_Closing()` and `Application_Deactivated()`. 
 
 ```CSharp
 Messenger.Default.Unregister<TextMessage>(this);
