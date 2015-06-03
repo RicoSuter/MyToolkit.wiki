@@ -2,7 +2,7 @@
 - **Platforms:** All (PCL)
 - **Inherits** from [[CommandBase]]. 
 
-An [ICommand](http://msdn.microsoft.com/en-us/library/system.windows.input.icommand(v=vs.110).aspx) implementation to create a command with a given task-based async method. The command cannot be executed again until the running task has been finished (CanExecute is false until the task finished, then CanExecute is calculated using the given predicate). 
+An [ICommand](http://msdn.microsoft.com/en-us/library/system.windows.input.icommand(v=vs.110).aspx) implementation to create a command with a given task-based async method. The command cannot be executed again until the running task has been finished (`CanExecute` is false until the task finished, then `CanExecute` is calculated using the given predicate). 
 
 ```CSharp
 public MyViewModel() // ctor
