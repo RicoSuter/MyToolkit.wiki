@@ -3,7 +3,7 @@
 
 Native looking LongListSelector for Windows Phone 8.1 WinRT apps. 
 
-XAML of a LongListSelector in a [[MtPage]]: 
+XAML of the `LongListSelector` in a [[MtPage]]: 
 
 ```CSharp
 <paging:MtPage ...> 
