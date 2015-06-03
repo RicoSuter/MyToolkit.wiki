@@ -7,11 +7,11 @@ Collection which can be used to sort and filter an existing collection. The view
 var source = new ObservableCollection<Person>();
 var view = new ObservableCollectionView<Person>(source);
 
-// set ordering and filter
+// Set ordering and filter
 view.Order = p => p.Age;
 view.Filter = p => p.Age > 20;
 
-// add a new person to the original source
+// Add a new person to the original source
 source.Add(new Person { Age = 10 });
 ```
 
