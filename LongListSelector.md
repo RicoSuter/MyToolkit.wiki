@@ -28,10 +28,12 @@ LongListSelector.ItemsSource = groups;
 ```
 
 List view: 
+
 ![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=967661)
 
 Zoomed out view: 
-![](image:http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=967662)
+
+![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=967662)
 
 Sample code from sample app:
 
