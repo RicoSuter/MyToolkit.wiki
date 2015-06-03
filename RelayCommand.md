@@ -7,8 +7,8 @@ See also [[AsyncRelayCommand]]
 The **RelayCommand** class implements the interface **ICommand** which can be used in various XAML elements, for example the **Button** control. The following listing shows sample XAML which binds to commands: 
 
 ```XAML
-<Button Command={Binding CreatePersonCommand}" />
-<Button Command={Binding DeletePersonCommand}" CommandParameter="{Binding Person}" />
+<Button Command="{Binding CreatePersonCommand}" />
+<Button Command="{Binding DeletePersonCommand}" CommandParameter="{Binding Person}" />
 ```
 
 And the view model with the commands: 
