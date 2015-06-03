@@ -6,12 +6,11 @@ The HTTP classes provide a simple API with additional HTTP featues.
 Features: 
 
 - **GZIP/deflate supported for ALL platforms** (also WP8) which is enabled by default
-- File upload (multipart/form-data)
+- File upload (`multipart/form-data`)
 - Custom connection timeout if needed
-- IProgress support to access the download progress (for uploading not implemented yet)
+- [IProgress](https://msdn.microsoft.com/en-us/library/hh138298(v=vs.110).aspx) support to access the download progress (for uploading not implemented yet)
 - Support for cancellation tokens
-- Portable class library for WP, SL, WinRT, WPF
-
+- Portable class library for Windows Phone, Silverlight, WinRT(Universal), WPF
 
 **HTTP GET**
 
