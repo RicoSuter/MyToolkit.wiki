@@ -1,6 +1,5 @@
 - **Package:** MyToolkit
 - **Platforms:** All (PCL)
-- **Renamed** from [[ObservableView]].
 
 Collection which can be used to sort and filter an existing collection. The view itself is an observable collection and is therefore meant to be used in XAML bindings. 
 
