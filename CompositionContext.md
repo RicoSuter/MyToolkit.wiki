@@ -1,9 +1,7 @@
 - **Package:** MyToolkit (PCL)
-- Platforms:** All (PCL)
-
-Usages: 
-
-- [ServiceLocator]
+- **Platforms:** All (PCL)
+- **Usages:**
+    - [[ServiceLocator]]
 
 Simple IoC container implementation. 
 
