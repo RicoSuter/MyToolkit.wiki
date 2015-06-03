@@ -14,7 +14,8 @@ The following generators are implemented:
 The **HtmlTextBlock** has scrollbars by default to support lazy loading of objects (virtualizing list). You can use the **HeaderTemplate** property to add an generic header on top of the generated controls within the scroll viewer. There is also a **FixedHtmlTextBlock** class without scrollbars (but which is not virtualized list - worse performance). 
 
 ```CSharp
-<controls:HtmlTextBlock ShowHeader="True" ShowFooter="True" Html="My html" x:Name="HtmlPresenter">
+<controls:HtmlTextBlock ShowHeader="True" ShowFooter="True" 
+                        Html="My html" x:Name="HtmlPresenter">
     <controls:HtmlTextBlock.HeaderTemplate>
         <DataTemplate>
             <TextBlock Text="My header" />
