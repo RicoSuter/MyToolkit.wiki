@@ -35,7 +35,7 @@ Every change in the original source forces the view to refilter and resort the c
 ```CSharp
 view.TrackCollectionChanges = false;
 foreach (var item in collection)
- source.Add(item);
+    source.Add(item);
 view.TrackCollectionChanges = true; // this will force a refiltering and resorting
 
 // or use
