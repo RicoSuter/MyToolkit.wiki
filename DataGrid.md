@@ -5,8 +5,8 @@ Data grid control to display data in a table (read-only).
 
 Features:
 
-- Navigation support (Navigate event)
-- Details view for selected item (ItemDetailsTemplate)
+- Navigation support using the `Navigate` event
+- Details view for selected item (`ItemDetailsTemplate`)
 - Sorted column can be changed
 - Apply filter to items source
 - Custom cell types to support other object types and writeable cells
@@ -50,11 +50,11 @@ Screenshot of the DataGrid:
 
 ![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=755792)
 
-**Tip:** Use d:DataContext to provide type information for type safe bindings in columns and the ItemDetailsTemplate. 
+**Tip:** Use `d:DataContext` to provide type information for type safe bindings in columns and the `ItemDetailsTemplate`. 
 
 ## Extensions
 
-**UseSingleSelectionAndDeselection**
+### UseSingleSelectionAndDeselection
 
 Used to allow only one selection which can also be deselected: 
 
