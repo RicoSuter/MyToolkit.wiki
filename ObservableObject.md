@@ -40,7 +40,7 @@ public class MyViewModel : ObservableObject
 
 Defining the property name as string is also possible but not recommended as it causes problems when refactoring. The performance impact of using lambdas versus strings is very small. 
 
-## Property changed event for dependent properties
+## Dependent or derived properties
 
 The following code shows how to update/raise a changed event for a dependent property: 
 
