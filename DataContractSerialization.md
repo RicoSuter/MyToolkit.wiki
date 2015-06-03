@@ -5,7 +5,9 @@ Used to serialize and deserialize an object using the DataContract serializer.
 
 ```CSharp
 var person = new Person();
+
 ...
+
 var xml = DataContractSerialization.Serialize(person);
 var person2 = DataContractSerialization.Deserialize<Person>(xml);
 ```
