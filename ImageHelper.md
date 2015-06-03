@@ -9,8 +9,9 @@ This class can be used for better image loading performance or to load images wi
 
 It is also possible to stop the image loading for example while scrolling a list in the [[MtListBox]]. 
 
+The `OnScrollingStateChanged` from the [[MtListBox]] class: 
+
 ```CSharp
-// event from the [[MtListBox|MtListBox]] (MyToolkit) class
 protected void OnScrollingStateChanged(object sender, ScrollingStateChangedEventArgs e)
 {
 	ImageHelper.IsEnabled = # e.NewValue;
