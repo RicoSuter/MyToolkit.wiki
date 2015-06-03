@@ -3,13 +3,13 @@ The MyToolkit library contains all necessary classes for implementing [MVVM](htt
 The following components are mostly needed for MVVM: 
 
 - INotifyPropertyChanged implementations: 
-    - [[ObservableObject|ObservableObject]]
-    - [[ViewModelBase|ViewModelBase]]
+    - [[ObservableObject]]
+    - [[ViewModelBase]]
 - ICommand implementations
-    - [[CommandBase|CommandBase]]
-    - [[RelayCommand|RelayCommand]]
-    - [[AsyncRelayCommand|AsyncRelayCommand]]
+    - [[CommandBase]]
+    - [[RelayCommand]]
+    - [[AsyncRelayCommand]]
 - A way for the view models to communicate with the views: 
-    - [[Messenger|Messenger]]
+    - [[Messenger]]
 
 The article "[Recommendations and best practices for implementing MVVM and XAML/.NET applications](http://blog.rsuter.com/recommendations-best-practices-implementing-mvvm-xaml-net-applications)" explains how to use the MVVM classes. 
