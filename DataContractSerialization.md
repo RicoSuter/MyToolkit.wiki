@@ -10,11 +10,11 @@ var xml = DataContractSerialization.Serialize(person);
 var person2 = DataContractSerialization.Deserialize<Person>(xml);
 ```
 
-**Note:** Use the BCL .NET **DataContract** and **DataMember** attributes to control the serialization process. 
+**Note:** Use the `DataContract` and `DataMember` attributes from the .NET BCL to control the serialization process. 
 
 Additional methods: 
 
-- SerializeAsync
-- DeserializeAsync
+- SerializeAsync()
+- DeserializeAsync()
 
 See also [[XmlSerialization]]
