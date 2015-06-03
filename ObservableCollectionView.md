@@ -46,7 +46,7 @@ The ObservableCollectionView uses [[weak events|WeakEvent]]] to register on the 
 
 ## Usage in a view model
 
-The following code shows a recommendation on how to use the `ObservableCollectionView` in a view model: 
+The following code shows how to use the `ObservableCollectionView` in a view model: 
 
 ```CSharp
 public class MySampleViewModel : ViewModelBase
