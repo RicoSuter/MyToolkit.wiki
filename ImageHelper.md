@@ -12,7 +12,8 @@ It is also possible to stop the image loading for example while scrolling a list
 The `OnScrollingStateChanged` from the [[MtListBox]] class: 
 
 ```CSharp
-protected void OnScrollingStateChanged(object sender, ScrollingStateChangedEventArgs e)
+protected void OnScrollingStateChanged(object sender, 
+    ScrollingStateChangedEventArgs e)
 {
 	ImageHelper.IsEnabled = # e.NewValue;
 }
