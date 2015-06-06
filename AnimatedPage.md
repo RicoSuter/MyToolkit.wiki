@@ -7,4 +7,4 @@ See [[paging|Paging Overview]] for an overview.
 
 Inherits from [[ExtendedPage]]
 
-Adds page animation to the page which perform better than the transition animations from the Windows Phone Toolkit. The animations (override the GetAnmiation method) and animated control (AnimationContext) can be customized. 
+Adds a page animation to the page which performs better than the transition animations from the Windows Phone Toolkit. The animations (override the `GetAnmiation()` method) and animated control (`AnimationContext`) can be customized. 

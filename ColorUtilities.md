@@ -5,9 +5,9 @@ Color related helper methods.
 
 Static methods: 
 
-- Mix
-- RemoveAlpha
-- ChangeAlpha
-- ToHex
-- FromHex
-- FromString (WinRT)
+- Mix()
+- RemoveAlpha()
+- ChangeAlpha()
+- ToHex()
+- FromHex()
+- FromString() (WinRT)

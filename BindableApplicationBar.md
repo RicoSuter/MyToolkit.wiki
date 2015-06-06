@@ -4,8 +4,7 @@
 A wrapper around the ApplicationBar control with support for bindings for the properties and commands. 
 
 ```XAML
-<phone:PhoneApplicationPage 
-    ...
+<phone:PhoneApplicationPage ...
     xmlns:Paging="clr-namespace:MyToolkit.Paging;assembly=MyToolkit.Extended">
 
     ...

@@ -1,7 +1,7 @@
 - **Package:** MyToolkit.Extended
 - **Platforms:** All
 
-Converts a datetime into its string representation. 
+Converts a datetime to a displayable string. 
 
 Parameters: 
 

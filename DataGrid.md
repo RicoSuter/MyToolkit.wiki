@@ -59,5 +59,6 @@ Screenshot of the DataGrid:
 Used to allow only one selection which can also be deselected: 
 
 ```XAML
-<controls:DataGrid controls:DataGridExtensions.UseSingleSelectionAndDeselection="true" />
+<controls:DataGrid 
+    controls:DataGridExtensions.UseSingleSelectionAndDeselection="true" />
 ```

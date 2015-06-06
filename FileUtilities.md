@@ -5,7 +5,7 @@ Provides helper methods for file I/O.
 
 Static methods: 
 
-- ReadAllTextAsync (WinRT)
-- WriteAllTextAsync (WinRT)
-- ReadAllText (WP)
-- WriteAllText (WP)
+- ReadAllTextAsync() (WinRT)
+- WriteAllTextAsync() (WinRT)
+- ReadAllText() (WP)
+- WriteAllText() (WP)

@@ -1,7 +1,7 @@
 - **Package:** MyToolkit.Extended
 - **Platforms:** WP7SL, WP8SL, WinRT(Universal)
 
-Used to serialize and deserialize an object using the DataContract serializer. 
+Provides methods to serialize and deserialize an object using the `DataContract` serializer. 
 
 ```CSharp
 var person = new Person();
@@ -9,7 +9,7 @@ var person = new Person();
 ...
 
 var xml = DataContractSerialization.Serialize(person);
-var person2 = DataContractSerialization.Deserialize<Person>(xml);
+var personCopy = DataContractSerialization.Deserialize<Person>(xml);
 ```
 
 **Note:** Use the `DataContract` and `DataMember` attributes from the .NET BCL to control the serialization process. 
