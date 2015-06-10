@@ -83,7 +83,7 @@ public sealed partial class App
 }
 ```
 
-Full sample: [App.xaml.cs](https://github.com/MyToolkit/Core/blob/master/SampleWindowsStoreApp/App.xaml.cs)
+Full sample: [App.xaml.cs](https://github.com/MyToolkit/Core/blob/master/src/SampleWindowsStoreApp/App.xaml.cs)
 
 **Replace the Frame class with MtFrame**
 

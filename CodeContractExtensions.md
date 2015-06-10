@@ -51,4 +51,4 @@ public void Foo(object a, string b)
 
 The `CodeContractExtensions` class has no dependencies to the MyToolkit library and can also be used as "standalone" class:
 
-- [CodeContractExtensions.cs](https://github.com/MyToolkit/Core/blob/master/MyToolkit/Utilities/CodeContractExtensions.cs)
+- [CodeContractExtensions.cs](https://github.com/MyToolkit/Core/blob/master/src/MyToolkit/Utilities/CodeContractExtensions.cs)

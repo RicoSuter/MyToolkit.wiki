@@ -140,4 +140,4 @@ The `IsLoading` property should be bound to a [ProgressIndicator](http://msdn.mi
 
 ## Source code
 
-- [ViewModelBase.cs](https://github.com/MyToolkit/Core/blob/master/MyToolkit/Mvvm/ViewModelBase.cs)
+- [ViewModelBase.cs](https://github.com/MyToolkit/Core/blob/master/src/MyToolkit/Mvvm/ViewModelBase.cs)

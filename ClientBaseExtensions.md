@@ -35,4 +35,4 @@ var person = client.Persons.Single(p => p.Firstname == "Test");
 ```
 
 ## Code
-- [ClientBaseExtensions.cs](https://github.com/MyToolkit/Core/blob/master/Shared/Networking/ClientBaseExtensions.cs)
+- [ClientBaseExtensions.cs](https://github.com/MyToolkit/Core/blob/master/src/Shared/Networking/ClientBaseExtensions.cs)

@@ -37,5 +37,5 @@ Zoomed out view:
 
 Sample code from sample app:
 
-- [LongListSelectorPage.xaml](https://github.com/MyToolkit/Core/blob/master/SampleUniversalPhoneApp/Views/LongListSelectorPage.xaml)
-- [LongListSelectorPage.xaml.cs](https://github.com/MyToolkit/Core/blob/master/SampleUniversalPhoneApp/Views/LongListSelectorPage.xaml.cs)
+- [LongListSelectorPage.xaml](https://github.com/MyToolkit/Core/blob/master/src/SampleUniversalPhoneApp/Views/LongListSelectorPage.xaml)
+- [LongListSelectorPage.xaml.cs](https://github.com/MyToolkit/Core/blob/master/src/SampleUniversalPhoneApp/Views/LongListSelectorPage.xaml.cs)
