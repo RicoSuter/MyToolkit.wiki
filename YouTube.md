@@ -1,6 +1,20 @@
 - **Package:** MyToolkit.Extended
 - **Platforms:** WP7SL, WP8SL, WinRT, UWP, WPF
 
+Provides methods to load the MP4 URL of a YouTube video. 
+
+```CSharp
+try
+{
+	var url = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality720P);
+	...
+}
+catch (Exception exception)
+{
+	// TODO show error (video uri not found)	
+}
+```
+
 ## WinRT and UWP
 
 **For Universal Windows and Windows Phone apps**
@@ -17,14 +31,16 @@ The XAML with the `MediaElement`:
 The code to start the video in the player (for example called in a button clicked handler):
 
 ```CSharp
-var url = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality720P);
-if (url # = null)
+try
 {
+	var url = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality720P);
 	player.Source = url.Uri;
 	player.Play();
 }
-else
-	// TODO show error (video uri not found)
+catch (Exception exception)
+{
+	// TODO show error (video uri not found)	
+}
 ```
 
 To avoid buffering issues in low bandwidth scenarios it is recommended to use the MS [player framework](https://playerframework.codeplex.com) (also check out [this discussion](http://mytoolkit.codeplex.com/discussions/433193))
