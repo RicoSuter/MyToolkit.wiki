@@ -2,7 +2,7 @@ Legend:
 
 - all = Available for all platforms (PCL)
 - SL = Silverlight 5
-- WinRT = Windows 8 and Windows Phone 8 (PCL library for W8 and WP8)
+- WinRT = Windows 8.1 and Windows Phone 8.1 (PCL library for W8.1 and WP8.1 WinRT)
 - UWP = Universal Windows Platform (Windows 10)
 - WP7SL = Windows Phone 7 Silverlight
 - WP8SL = Windows Phone 8 Silverlight
