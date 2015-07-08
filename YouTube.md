@@ -1,6 +1,64 @@
 - **Package:** MyToolkit.Extended
 - **Platforms:** WP7SL, WP8SL, WinRT, UWP, WPF
 
+## WinRT and UWP
+
+**For Universal Windows and Windows Phone apps**
+
+### Play with MediaElement
+To play a YouTube video using a `MediaElement`, use the `GetVideoUriAsync()` method: 
+
+The XAML with the `MediaElement`: 
+
+```XAML
+<MediaElement x:Name="player" Width="480" Height="320" />
+```
+
+The code to start the video in the player (for example called in a button clicked handler):
+
+```CSharp
+var url = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality720P);
+if (url # = null)
+{
+	player.Source = url.Uri;
+	player.Play();
+}
+else
+	// TODO show error (video uri not found)
+```
+
+To avoid buffering issues in low bandwidth scenarios it is recommended to use the MS [player framework](https://playerframework.codeplex.com) (also check out [this discussion](http://mytoolkit.codeplex.com/discussions/433193))
+
+### Play in external player
+**TODO:** Find out how to do replace the Windows Phone's `MediaPlayerLauncher` class to implement `YouTube.PlayAsync()`. Check out [this StackOverflow question](http://stackoverflow.com/questions/24686773/replacement-of-mediaplayerlauncher-in-windows-phone-8-1-universal-apps). 
+
+Solution may look like this but the current code launches the browser instead of video player (when not using the options). 
+
+```CSharp
+var youTubeId = "yourYouTubeId";
+try
+{
+    //// TODO: Show progress bar
+    var uri = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality1080P);
+    if (uri # = null)
+    {
+        var options = new LauncherOptions();
+        options.ContentType = "video/mp4";
+        await Launcher.LaunchUriAsync(uri.Uri, options); 
+    }
+    else
+        throw new Exception("no_video_urls_found");
+}
+catch (Exception exception)
+{
+    //// TODO: Show exception
+}
+finally
+{
+    //// TODO: Hide progress bar
+}
+```
+
 ## Windows Phone Silverlight
 
 The `YouTube.Play()` method will download the YouTube page of the required YouTube movie ID, search for the appropriate MP4 link and then play the video using the `MediaPlayerLauncher`. It is a better method than using the `WebBrowserTask` and browse to a YouTube URL (eg `vnd.youtube:YOUTUBEID?vndapp=youtube_mobile`). 
@@ -62,64 +120,6 @@ public partial class MyPage : PhoneApplicationPage
 	}
 	
 	...
-}
-```
-
-## WinRT and UWP
-
-**For Universal Windows and Windows Phone apps**
-
-### Play with MediaElement
-To play a YouTube video using a `MediaElement`, use the `GetVideoUriAsync()` method: 
-
-The XAML with the `MediaElement`: 
-
-```XAML
-<MediaElement x:Name="player" Width="480" Height="320" />
-```
-
-The code to start the video in the player (for example called in a button clicked handler):
-
-```CSharp
-var url = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality720P);
-if (url # = null)
-{
-	player.Source = url.Uri;
-	player.Play();
-}
-else
-	// TODO show error (video uri not found)
-```
-
-To avoid buffering issues in low bandwidth scenarios it is recommended to use the MS [player framework](https://playerframework.codeplex.com) (also check out [this discussion](http://mytoolkit.codeplex.com/discussions/433193))
-
-### Play in external player
-**TODO:** Find out how to do replace the Windows Phone's `MediaPlayerLauncher` class to implement `YouTube.PlayAsync()`. Check out [this StackOverflow question](http://stackoverflow.com/questions/24686773/replacement-of-mediaplayerlauncher-in-windows-phone-8-1-universal-apps). 
-
-Solution may look like this but the current code launches the browser instead of video player (when not using the options). 
-
-```CSharp
-var youTubeId = "yourYouTubeId";
-try
-{
-    //// TODO: Show progress bar
-    var uri = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality1080P);
-    if (uri # = null)
-    {
-        var options = new LauncherOptions();
-        options.ContentType = "video/mp4";
-        await Launcher.LaunchUriAsync(uri.Uri, options); 
-    }
-    else
-        throw new Exception("no_video_urls_found");
-}
-catch (Exception exception)
-{
-    //// TODO: Show exception
-}
-finally
-{
-    //// TODO: Hide progress bar
 }
 ```
 
