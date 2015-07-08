@@ -1,7 +1,7 @@
 - **Package:** MyToolkit.Extended
 - **Platforms:** WinRT, UWP
 
-Data grid control to display data in a table (read-only). 
+Data grid control to display data in a table. 
 
 ![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=755792)
 
