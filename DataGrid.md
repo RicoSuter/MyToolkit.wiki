@@ -3,8 +3,6 @@
 
 Data grid control to display data in a table (read-only). 
 
-Screenshot of the DataGrid: 
-
 ![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=755792)
 
 Features:
