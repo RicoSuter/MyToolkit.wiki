@@ -6,7 +6,8 @@ Provides methods to load the MP4 URL of a YouTube video.
 ```CSharp
 try
 {
-	var url = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality720P);
+	var url = await YouTube.GetVideoUriAsync(
+            youTubeId, YouTubeQuality.Quality720P);
 	...
 }
 catch (Exception exception)
@@ -33,7 +34,9 @@ The code to start the video in the player (for example called in a button clicke
 ```CSharp
 try
 {
-	var url = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality720P);
+	var url = await YouTube.GetVideoUriAsync(
+            youTubeId, YouTubeQuality.Quality720P);
+
 	player.Source = url.Uri;
 	player.Play();
 }
@@ -55,15 +58,12 @@ var youTubeId = "yourYouTubeId";
 try
 {
     //// TODO: Show progress bar
-    var uri = await YouTube.GetVideoUriAsync(youTubeId, YouTubeQuality.Quality1080P);
-    if (uri # = null)
-    {
-        var options = new LauncherOptions();
-        options.ContentType = "video/mp4";
-        await Launcher.LaunchUriAsync(uri.Uri, options); 
-    }
-    else
-        throw new Exception("no_video_urls_found");
+    var uri = await YouTube.GetVideoUriAsync(
+        youTubeId, YouTubeQuality.Quality1080P);
+
+    var options = new LauncherOptions();
+    options.ContentType = "video/mp4";
+    await Launcher.LaunchUriAsync(uri.Uri, options); 
 }
 catch (Exception exception)
 {
