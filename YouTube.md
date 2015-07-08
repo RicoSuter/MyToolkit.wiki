@@ -126,4 +126,4 @@ finally
 ## YouTube Terms of Service
 Be aware that the YouTubes Terms of Service states in part II, 10. that it is prohibited to "access any portion of any YouTube audiovisual content by any means other than use of a YouTube player or other video player expressly authorized by YouTube". 
 
-https://developers.google.com/youtube/terms
+developers.google.com/youtube/terms
