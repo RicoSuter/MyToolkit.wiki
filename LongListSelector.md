@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WinRT(Universal) Windows Phone
+- **Platforms:** WinRT, UWP, Windows Phone
 
 Native looking LongListSelector for Windows Phone 8.1 WinRT apps. 
 

@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WinRT(Universal)
+- **Platforms:** WinRT, UWP
 
 Improved page class.
 

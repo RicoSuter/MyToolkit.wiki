@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WP7SL, WP8SL, WinRT(Universal)
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP
 
 Provides methods to send WOL magic packets to other computers. 
 

@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WP7SL, WP8SL, WinRT(Universal), SL5, WPF
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP, SL5, WPF
 
 Provides methods to register an event callback which is called only once. 
 

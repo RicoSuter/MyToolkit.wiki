@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WP7SL, WP8SL, WinRT(Universal), WPF
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP, WPF
 
 ## Windows Phone Silverlight
 
@@ -65,7 +65,7 @@ public partial class MyPage : PhoneApplicationPage
 }
 ```
 
-## WinRT (Universal)
+## WinRT and UWP
 
 **For Universal Windows and Windows Phone apps**
 

@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WinRT(Universal)
+- **Platforms:** WinRT, UWP
 
 Replacement of the original Application class. See [[paging|Paging Overview]] for more information. 
 

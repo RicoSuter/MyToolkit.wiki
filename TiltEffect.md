@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platform:** WinRT(Universal)
+- **Platform:** WinRT, UWP
 
 Provides an attached property for `FrameworkElement`s to have a tilt effect animation on them (like provided in the WP toolkit). 
 

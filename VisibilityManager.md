@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platform:** WinRT(Universal)
+- **Platform:** WinRT, UWP
 
 The `VisibilityManager` class provides attached properties to show and hide UI elements dependent on the screen size. This is useful to implement an app with support for the various screen sizes (landscape, portrait, snapped view) for Windows 8 apps. 
 

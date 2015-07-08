@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WinRT(Universal)
+- **Platforms:** WinRT, UWP
 
 Provides static methods for connecting a view model to a view. 
 

@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WinRT(Universal)
+- **Platforms:** WinRT, UWP
 
 Used to display an icon from a font and a header. 
 

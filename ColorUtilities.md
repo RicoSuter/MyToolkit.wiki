@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WP7SL, WP8SL, WinRT(Universal)
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP
 
 Color related helper methods. 
 
@@ -10,4 +10,4 @@ Static methods:
 - ChangeAlpha()
 - ToHex()
 - FromHex()
-- FromString() (WinRT)
+- FromString() (WinRT, UWP)

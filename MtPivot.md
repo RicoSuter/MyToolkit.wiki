@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WinRT(Universal)
+- **Platforms:** WinRT, UWP
 
 **Notice:** It is recommended to use this control only for Windows apps; Windows Phone has a [native Pivot](http://msdn.microsoft.com/en-us/library/windows/apps/ff941098(v=vs.105).aspx) control, check out the [[PivotExtensions]] class for attached properties for the Windows Phone's Pivot control. 
 

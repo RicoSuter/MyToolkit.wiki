@@ -10,7 +10,7 @@ Features:
 - Custom connection timeout if needed
 - [IProgress](https://msdn.microsoft.com/en-us/library/hh138298(v=vs.110).aspx) support to access the download progress (for uploading not implemented yet)
 - Support for cancellation tokens
-- Portable class library for Windows Phone, Silverlight, WinRT(Universal), WPF
+- Portable class library for Windows Phone, Silverlight, WinRT, UWP, WPF
 
 **HTTP GET**
 

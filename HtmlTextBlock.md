@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WP7SL, WP8SL, WinRT(Universal)
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP
 
 With this control you can display **HTML** without using the WebBrowser control. The control uses an extendable parser which generates native controls.
 

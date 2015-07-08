@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WP7SL, WP8SL, WinRT(Universal)
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP
 
 A [ListBox](http://msdn.microsoft.com/library/system.windows.forms.listbox(v=vs.110).aspx) with additional features. 
 
@@ -10,7 +10,7 @@ A [ListBox](http://msdn.microsoft.com/library/system.windows.forms.listbox(v=vs.
     - Check out [this StackOverflow question](http://stackoverflow.com/questions/8008929/margin-on-itemscontrol-of-virtualizing-listbox-not-working-properly)) for more information
 - Every item automatically stretches to the full width of the control. 
 
-**Features on WinRT(Universal):** 
+**Features on WinRT, UWP:** 
 
 - Transparent background
 - Scrolling events and properties: 

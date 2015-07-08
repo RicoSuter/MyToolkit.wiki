@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WP7SL, WP8SL, WinRT(Universal)
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP
 
 This class can be used for better image loading performance or to load images with username-password authentication (by using an [[AuthenticatedUri]] object). 
 

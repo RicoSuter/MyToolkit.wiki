@@ -1,11 +1,11 @@
 - **Package:** MyToolkit.Extended
-- **Platforms:** WP7SL, WP8SL, WinRT(Universal)
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP
 
-Improved paging classes for Universal Apps and Windows Phone Silverlight apps. 
+Improved paging classes for Universal Windows Apps and Windows Phone Silverlight apps. 
 
-## WinRT (Universal Apps)
+## WinRT and UWP
 
-**For Universal Windows and Windows Phone apps**
+**For Universal Windows Apps (UWP) and Windows Phone Apps**
 
 The Page, Frame, SuspensionManager and other classes have been reimplemented to avoid the annoying page caching problem (see this [StackOverflow Question](http://stackoverflow.com/questions/11539755/winrt-frame-how-to-create-new-page-instance-on-navigate-and-keep-the-page-ins)) and to add more features - for example asynchronous navigation methods. 
 
