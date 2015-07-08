@@ -3,6 +3,10 @@
 
 Data grid control to display data in a table (read-only). 
 
+Screenshot of the DataGrid: 
+
+![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=755792)
+
 Features:
 
 - Navigation support using the `Navigate` event
@@ -45,10 +49,6 @@ Features:
     </controls:DataGrid.ItemDetailsTemplate>
 </controls:DataGrid>
 ```
-
-Screenshot of the DataGrid: 
-
-![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=755792)
 
 **Tip:** Use `d:DataContext` to provide type information for type safe bindings in columns and the `ItemDetailsTemplate`. 
 
