@@ -181,6 +181,7 @@ Package: MyToolkit
 Package: MyToolkit and MyToolkit.Extended 
 
 - [[ApplicationSettings]] (PCL but WinRT, WPF and WP only), simple class to access application settings. 
+- [[StorageApplicationSettings]], class to access application settings which are stored in files and use the DataContractSerializer or XmlSerializer. 
 - [[FileUtilities]] (WinRT, WP), WriteAllText(Async) and ReadAllText(Async) methods
 
 ## Events
