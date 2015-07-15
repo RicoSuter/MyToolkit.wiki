@@ -42,7 +42,7 @@ private void OnHtmlTextBlockLoaded(object sender, RoutedEventArgs e)
 }
 ```
 
-It is also possible to implement new generators for new HTML tags. 
+It is also possible to implement new generators for other HTML tags. 
 
 ## Notes
 
