@@ -23,22 +23,10 @@ event of the control and changing the dictionary in the `Generators` property:
 ```CSharp
 private void OnHtmlTextBlockLoaded(object sender, RoutedEventArgs e)
 {
-    var block = (HtmlView)sender;
-    block.Generators["h1"] = new ParagraphGenerator
-    {
-        FontSize = (double)Resources["TextStyleLargeFontSize"] + 6, 
-        FontWeight = FontWeights.Bold
-    };
-    block.Generators["h2"] = new ParagraphGenerator
-    {
-        FontSize = (double)Resources["TextStyleLargeFontSize"] + 4, 
-        FontWeight = FontWeights.Bold
-    };
-    block.Generators["h3"] = new ParagraphGenerator
-    {
-        FontSize = (double)Resources["TextStyleLargeFontSize"] + 2,
-        FontWeight = FontWeights.Bold
-    };
+    var view = (HtmlView)sender;	
+	view.GetGenerator<ParagraphGenerator>("h1").FontWeight = FontWeights.Bold;
+	view.GetGenerator<ParagraphGenerator>("h2").FontWeight = FontWeights.Bold;
+	view.GetGenerator<ParagraphGenerator>("h3").FontWeight = FontWeights.Bold;
 }
 ```
 
