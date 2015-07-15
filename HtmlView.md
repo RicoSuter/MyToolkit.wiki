@@ -6,10 +6,10 @@ The control uses an extendable parser which generates native controls.
 
 The following UI control generators are implemented: 
 
-- Italic and bold font (`em` and `strong` tag)
-- Image (`img` tag)
-- Link (`a` tag)
 - Paragraph (`p` and `h1/h2/h3` tags): [[ParagraphGenerator]]
+- Italic and bold font (`em` and `strong` tag)
+- Link (`a` tag)
+- Image (`img` tag)
 - Unordered lists (`ul` and `li` tags)
 
 If you need scrollbars, use the [[ScrollableHtmlView]] control for much 
