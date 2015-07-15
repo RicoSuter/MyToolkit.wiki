@@ -1,4 +1,7 @@
-Generates the UI controls for the `p` or other block elements. Used in the [[HtmlView]] control. 
+- **Package:** MyToolkit.Extended
+- **Platforms:** WP7SL, WP8SL, WinRT, UWP
+
+Generates the UI controls for the `p` or other block HTML tags. Used in the [[HtmlView]] control. 
 
 Properties: 
 
