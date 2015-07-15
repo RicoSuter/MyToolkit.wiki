@@ -9,7 +9,7 @@ The following UI control generators are implemented:
 - Italic and bold font (`em` and `strong` tag)
 - Image (`img` tag)
 - Link (`a` tag)
-- Paragraph (`p` tag)
+- Paragraph (`p` and `h1/h2/h3` tags): [[ParagraphGenerator]]
 - Unordered lists (`ul` and `li` tags)
 
 If you need scrollbars, use the [[ScrollableHtmlView]] control for much 
