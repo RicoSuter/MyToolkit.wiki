@@ -21,7 +21,7 @@ The generated HTML elements can be enhanced or changed by registering to the `Lo
 event of the control and changing the dictionary in the `Generators` property:  
 
 ```CSharp
-private void OnHtmlTextBlockLoaded(object sender, RoutedEventArgs e)
+private void OnHtmlViewLoaded(object sender, RoutedEventArgs e)
 {
     var view = (HtmlView)sender;	
 	view.GetGenerator<ParagraphGenerator>("h1").FontWeight = FontWeights.Bold;
