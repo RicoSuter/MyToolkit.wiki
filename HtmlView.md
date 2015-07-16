@@ -32,6 +32,11 @@ private void OnHtmlViewLoaded(object sender, RoutedEventArgs e)
 
 It is also possible to implement new generators for other HTML tags. 
 
+### Use default text foreground brush for links
+
+    HtmlView.GetGenerator<LinkGenerator>("a").Foreground = 
+        (Brush) Resources["ApplicationForegroundThemeBrush"];
+
 ## Notes
 
 - Some generators are missing in the WinRT version.
