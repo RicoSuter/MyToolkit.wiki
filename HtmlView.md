@@ -44,6 +44,10 @@ private void OnHtmlTextBlockLoaded(object sender, RoutedEventArgs e)
 
 It is also possible to implement new generators for new HTML tags. 
 
+## Set maximum content width
+
+To set the maximum allowed width of the content set the `InnerMaxWidth` property. The content well be centered in the control. 
+
 ## Notes
 
 - Some generators are missing in the WinRT version.
