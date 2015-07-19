@@ -20,3 +20,7 @@ You should always prefer to use **ScrollableHtmlView** with **HeaderTemplate** a
     </controls:HtmlTextBlock.FooterTemplate>
 </controls:HtmlTextBlock>
 ```
+
+## Set maximum content width
+
+To set the maximum allowed width of the content set the `InnerMaxWidth` property. The content well be centered in the control. 

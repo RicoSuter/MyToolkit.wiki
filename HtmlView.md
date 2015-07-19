@@ -37,10 +37,6 @@ It is also possible to implement new generators for other HTML tags.
     HtmlView.GetGenerator<LinkGenerator>("a").Foreground = 
         (Brush) Resources["ApplicationForegroundThemeBrush"];
 
-## Set maximum content width
-
-To set the maximum allowed width of the content set the `InnerMaxWidth` property. The content well be centered in the control. 
-
 ## Notes
 
 - Some generators are missing in the WinRT version.
