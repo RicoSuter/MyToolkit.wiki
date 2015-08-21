@@ -1,4 +1,7 @@
-The HamburgerFrameFactory is used to create a [[Hamburger]] based UWP app using the MyToolkit [[paging classes|Paging]].
+- **Package:** MyToolkit.Extended (2.4.1+)
+- **Platform:** UWP (Universal Windows Platform)
+
+The HamburgerFrameFactory is used to an UWP app based on the [[Hamburger]] control and the MyToolkit [[paging classes|Paging Overview]].
 
     sealed partial class App : MtApplication
     {
@@ -51,3 +54,5 @@ The HamburgerFrameFactory is used to create a [[Hamburger]] based UWP app using 
             return _hamburgerFrameFactory.Frame;
         }
     }
+
+Check out the [SampleUwpApp](https://github.com/MyToolkit/MyToolkit/tree/master/src/SampleUwpApp) project for a complete sample.
