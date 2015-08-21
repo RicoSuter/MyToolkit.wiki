@@ -1,7 +1,9 @@
 - **Package:** MyToolkit.Extended (2.4.1+)
 - **Platform:** UWP (Universal Windows Platform)
 
-The HamburgerFrameFactory is used to an UWP app based on the [[Hamburger]] control and the MyToolkit [[paging classes|Paging Overview]]. The following code shows how to replace the initial `App.xaml.cs` code: 
+The HamburgerFrameFactory is used to an UWP app based on the [[Hamburger]] control and the MyToolkit [[paging classes|Paging Overview]]. 
+
+The following code shows how to replace the initial `App.xaml.cs` code: 
 
     sealed partial class App : MtApplication
     {
