@@ -44,3 +44,5 @@ Available hamburger item types:
 - [[HamburgerItem]]
 - [[SearchHamburgerItem]]
 - [[PageHamburgerItem]]
+
+The size of the hamburger icon is 48x48 px.
