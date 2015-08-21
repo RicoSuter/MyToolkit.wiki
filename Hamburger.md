@@ -3,7 +3,9 @@
 
 A hamburger control for UWP (Universal App Platform) with **TopItems** and **BottomItems**, a pane with open/closed state and various other features.
 
-TODO: Add images
+![](MyToolkitHamburgerClosed.png)
+
+![](MyToolkitHamburgerOpen.png)
 
 We recommend to use the hamburger control with the [[HamburgerFrameFactory]] and the [[MtFrame]] class. Of course, the control can also be instantiated in XAML (without built-in navigation support): 
 
