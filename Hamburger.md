@@ -1,3 +1,5 @@
+# Hamburger control for UWP (Universal App Platform)
+
 - **Package:** MyToolkit.Extended
 - **Platform:** UWP (Universal Windows Platform)
 
