@@ -3,6 +3,10 @@
 
 A hamburger control for UWP (Universal App Platform) with **TopItems** and **BottomItems**, a pane with open/closed state and various other features.
 
+![](MyToolkitHamburgerClosedLight.png)
+
+![](MyToolkitHamburgerOpenLight.png)
+
 ![](MyToolkitHamburgerClosed.png)
 
 ![](MyToolkitHamburgerOpen.png)
