@@ -5,7 +5,7 @@ A hamburger control for UWP (Universal App Platform) with **TopItems** and **Bot
 
 TODO: Add images
 
-We recommend to use the hamburger control with [[HamburgerFrameFactory]] and the [[MtFrame]] class. Of course, the control can also be instantiated in XAML (without built-in navigation support): 
+We recommend to use the hamburger control with the [[HamburgerFrameFactory]] and the [[MtFrame]] class. Of course, the control can also be instantiated in XAML (without built-in navigation support): 
 
 	<controls:Hamburger>
 		<controls:Hamburger.TopItems>
@@ -39,6 +39,6 @@ We recommend to use the hamburger control with [[HamburgerFrameFactory]] and the
 
 Available hamburger item types: 
 
-- HamburgerItem
-- SearchHamburgerItem
-- PageHamburgerItem
+- [[HamburgerItem]]
+- [[SearchHamburgerItem]]
+- [[PageHamburgerItem]]
