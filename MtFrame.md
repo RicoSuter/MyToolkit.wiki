@@ -21,7 +21,7 @@ New methods:
 - **GoBackToAsync([[MtPageDescription]] page)**: Navigate back to a specific page.
 - **GetNearestPageOfTypeInBackStack(Type pageType)**: Get the next page in the back stack of a specific type. 
 - **RemovePageFromStack** and **RemovePageFromStackAt**: Used to remove a page from the page stack. The [[PageDescription]] object can be obtained from the **Pages** property. 
-
+- **MovePageToTopOfStackAsync**: Moves and navigates the page to the top of the page stack and removes it from the current position. 
 
 New properties
 
