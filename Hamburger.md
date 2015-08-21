@@ -34,3 +34,9 @@ We recommend to use the hamburger control with [[HamburgerFrameFactory]] and the
 			</controls:HamburgerItem>
 		</controls:Hamburger.BottomItems>
 	</controls:Hamburger>
+
+Available hamburger item types: 
+
+- HamburgerItem
+- SearchHamburgerItem
+- PageHamburgerItem
