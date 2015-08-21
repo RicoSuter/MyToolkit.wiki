@@ -1,7 +1,9 @@
 - **Package:** MyToolkit.Extended (2.4.1+)
 - **Platform:** UWP (Universal Windows Platform)
 
-A hamburger control with **TopItems** and **BottomItems**, a pane with open/closed state and various other features.
+A hamburger control for UWP (Universal App Platform) with **TopItems** and **BottomItems**, a pane with open/closed state and various other features.
+
+TODO: Add images
 
 We recommend to use the hamburger control with [[HamburgerFrameFactory]] and the [[MtFrame]] class. To instantiate the hamburger in the ordinary way (without navigation support), check out the following sample: 
 
