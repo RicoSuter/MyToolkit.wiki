@@ -51,6 +51,18 @@ Features:
 
 **Tip:** Use `d:DataContext` to provide type information for type safe bindings in columns and the `ItemDetailsTemplate`. 
 
+## Disable row padding
+
+To disable the default row padding just set the `RowStyle`: 
+
+    <controls:DataGrid>
+        <controls:DataGrid.RowStyle>
+            <Style TargetType="ListBoxItem">
+                <Setter Property="Padding" Value="0"></Setter>
+            </Style>
+        </controls:DataGrid.RowStyle>
+    </controls:DataGrid>
+
 ## Extensions
 
 ### UseSingleSelectionAndDeselection
