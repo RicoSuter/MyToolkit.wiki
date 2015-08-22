@@ -4,6 +4,7 @@
 Data grid control to display data in a table. 
 
 ![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=mytoolkit&DownloadId=755792)
+![](DataGridUwp.png)
 
 Features:
 
