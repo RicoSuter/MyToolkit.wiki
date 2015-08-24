@@ -15,30 +15,24 @@ We recommend to use the hamburger control with the [[HamburgerFrameFactory]] and
 
 	<controls:Hamburger>
 		<controls:Hamburger.TopItems>
-			<controls:HamburgerItem>
+			<controls:HamburgerItem Content="Account">
 				<controls:HamburgerItem.Icon>
 					<SymbolIcon Symbol="Account" />
 				</controls:HamburgerItem.Icon>
 				<controls:HamburgerItem.ContentIcon>
 					<SymbolIcon Symbol="Account" />
 				</controls:HamburgerItem.ContentIcon>
-				<controls:HamburgerItem.Content>
-					Account
-				</controls:HamburgerItem.Content>
 			</controls:HamburgerItem>
 			<controls:SearchHamburgerItem />
 		</controls:Hamburger.TopItems>
 		<controls:Hamburger.BottomItems>
-			<controls:HamburgerItem>
+			<controls:HamburgerItem Content="Admin">
 				<controls:HamburgerItem.Icon>
 					<SymbolIcon Symbol="Admin" />
 				</controls:HamburgerItem.Icon>
 				<controls:HamburgerItem.ContentIcon>
 					<SymbolIcon Symbol="Admin" />
 				</controls:HamburgerItem.ContentIcon>
-				<controls:HamburgerItem.Content>
-					Admin
-				</controls:HamburgerItem.Content>
 			</controls:HamburgerItem>
 		</controls:Hamburger.BottomItems>
 	</controls:Hamburger>
