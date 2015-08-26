@@ -1,13 +1,13 @@
 - **Package:** MyToolkit.Extended (2.4.1+)
 - **Platform:** UWP (Universal Windows Platform)
 
-The HamburgerFrameFactory is used to an UWP app based on the [[Hamburger]] control and the MyToolkit [[paging classes|Paging Overview]]. 
+The HamburgerFrameBuilder is used to an UWP app based on the [[Hamburger]] control and the MyToolkit [[paging classes|Paging Overview]]. 
 
 The following code shows how to replace the initial `App.xaml.cs` code: 
 
     sealed partial class App : MtApplication
     {
-        private HamburgerFrameFactory _hamburgerFrameFactory;
+        private HamburgerFrameBuilder _hamburgerFrameBuilder;
 
         public App()
         {
@@ -18,9 +18,9 @@ The following code shows how to replace the initial `App.xaml.cs` code:
 
         public override UIElement CreateWindowContentElement()
         {
-            _hamburgerFrameFactory = new HamburgerFrameFactory();
-            _hamburgerFrameFactory.Hamburger.Header = new HamburgerHeader();
-            _hamburgerFrameFactory.Hamburger.TopItems = new ObservableCollection<HamburgerItem>
+            _hamburgerFrameBuilder = new HamburgerFrameFactory();
+            _hamburgerFrameBuilder.Hamburger.Header = new HamburgerHeader();
+            _hamburgerFrameBuilder.Hamburger.TopItems = new ObservableCollection<HamburgerItem>
             {
                 new PageHamburgerItem
                 {
@@ -38,7 +38,7 @@ The following code shows how to replace the initial `App.xaml.cs` code:
                     PageType = typeof(MoviePage)
                 }
             };
-            _hamburgerFrameFactory.Hamburger.BottomItems = new ObservableCollection<HamburgerItem>
+            _hamburgerFrameBuilder.Hamburger.BottomItems = new ObservableCollection<HamburgerItem>
             {
                 new PageHamburgerItem
                 {
@@ -48,12 +48,12 @@ The following code shows how to replace the initial `App.xaml.cs` code:
                     PageType = typeof(SettingsPage)
                 }
             };
-            return _hamburgerFrameFactory.Hamburger;
+            return _hamburgerFrameBuilder.Hamburger;
         }
 
         public override MtFrame GetFrame(UIElement windowContentElement)
         {
-            return _hamburgerFrameFactory.Frame;
+            return _hamburgerFrameBuilder.Frame;
         }
     }
 
