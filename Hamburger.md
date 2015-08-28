@@ -11,7 +11,7 @@ A hamburger control for UWP (Universal App Platform) with **TopItems** and **Bot
 
 ![](MyToolkitHamburgerOpen.png)
 
-We recommend to use the hamburger control with the [[HamburgerFrameFactory]] and the [[MtFrame]] class. Of course, the control can also be instantiated in XAML (without built-in navigation support): 
+We recommend to use the hamburger control with the [[HamburgerFrameBuilder]] and the [[MtFrame]] class. Of course, the control can also be instantiated in XAML (without built-in navigation support): 
 
 	<controls:Hamburger>
 		<controls:Hamburger.TopItems>
