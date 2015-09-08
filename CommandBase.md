@@ -11,9 +11,9 @@ Sample implementation:
 ```CSharp
 public class DeletePersonCommand<Person> : CommandBase<Person>
 {
-	private PersonRepository _personRepository; 
+	private IPersonRepository _personRepository; 
 	
-	public DeletePersonCommand(PersonRepository personRepository)
+	public DeletePersonCommand(IPersonRepository personRepository)
 	{
 		_personRepository = personRepository;
 	}
