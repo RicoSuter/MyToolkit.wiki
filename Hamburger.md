@@ -1,5 +1,5 @@
 - **Package:** MyToolkit.Extended (2.4.1+)
-- **Platform:** UWP (Universal Windows Platform)
+- **Platform:** UWP (Universal Windows Platform, Windows 10)
 
 A hamburger control for UWP (Universal App Platform) with **TopItems** and **BottomItems**, a pane with open/closed state and various other features.
 
