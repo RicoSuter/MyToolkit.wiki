@@ -19,7 +19,7 @@ The following code shows how to replace the initial `App.xaml.cs` code:
         public override UIElement CreateWindowContentElement()
         {
             _hamburgerFrameBuilder = new HamburgerFrameBuilder();
-            _hamburgerFrameBuilder.Hamburger.Header = new HamburgerHeader();
+            _hamburgerFrameBuilder.Hamburger.Header = new MyHamburgerHeader();
             _hamburgerFrameBuilder.Hamburger.TopItems = new ObservableCollection<HamburgerItem>
             {
                 new PageHamburgerItem
