@@ -7,6 +7,8 @@ The `UndoRedoManager` implements the command pattern and uses the [[GraphPropert
 
 Only properties which call the [[GraphObservableObject]]'s `Set()` method are tracked for undo/redo. Multiple property changes in the same dispatcher action are grouped into one undo/redo command. 
 
+For more information, you should also read the article "[A transparent undo/redo mechanism for XAML applications](https://blog.rsuter.com/a-transparent-undoredo-mechanism-for-xaml-applications/)". 
+
 ## Usage
 
 First we implement our object model based on [[GraphObservableObject]] objects and [ObservableCollection](http://msdn.microsoft.com/en-us/library/ms668604(v=vs.110).aspx)s: 
