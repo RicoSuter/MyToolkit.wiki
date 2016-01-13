@@ -17,13 +17,12 @@ better performance (instead of putting the **HtmlView** into a **ScrollViewer**)
 
 ## Change tag rendering styles
 
-The generated HTML elements can be enhanced or changed by changing the dictionary in the `Generators` property:  
+The generated HTML elements can be enhanced or changed by adding or modifying existing generators:  
 
 ```CSharp
 MyHtmlView.GetGenerator<ParagraphGenerator>("h1").FontWeight = FontWeights.Bold;
 MyHtmlView.GetGenerator<ParagraphGenerator>("h2").FontWeight = FontWeights.Bold;
 MyHtmlView.GetGenerator<ParagraphGenerator>("h3").FontWeight = FontWeights.Bold;
-}
 ```
 
 It is also possible to implement new generators for other HTML tags. If the generators are changed when the HTML is already set, call `MyHtmlView.Refresh()` to rerender the HTML.
